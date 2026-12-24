@@ -1,0 +1,22 @@
+# LAST BAR has its own Netlify site: lastbar.neatlabs.ai
+# In Netlify, set Base directory to apps/last-bar. Everything else comes from this file.
+[build]
+command = "echo LAST BAR has no build step"
+publish = "public"
+
+[[headers]]
+for = "/*"
+
+[headers.values]
+X-Content-Type-Options = "nosniff"
+X-Frame-Options = "DENY"
+Referrer-Policy = "strict-origin-when-cross-origin"
+Cross-Origin-Opener-Policy = "same-origin"
+Permissions-Policy = "camera=(self), microphone=(), geolocation=(self), accelerometer=(self), gyroscope=(self), magnetometer=(self), payment=(), usb=()"
+Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://overpass.private.coffee https://tiles.openfreemap.org https://geocoding-api.open-meteo.com https://en.wikipedia.org https://upload.wikimedia.org https://thumb.wikimedia.org https://basemap.nationalmap.gov; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+
+[[headers]]
+for = "/sw.js"
+
+[headers.values]
+Cache-Control = "no-cache"
