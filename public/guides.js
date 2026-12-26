@@ -227,5 +227,48 @@ window.LB_GUIDES = [
 ['Try Wi-Fi calling, or a landline.','Some newer phones can text emergency services by satellite. Go outside and look for it.'],
 ['Message your out-of-area contact.','Far-off lines often work when local ones do not.'],
 ['Use a battery, crank or car radio for news.','In the US, NOAA Weather Radio runs around the clock.'],
-['No contact by the time you agreed? Go to the meeting spot in your plan.','']]}
+['No contact by the time you agreed? Go to the meeting spot in your plan.','']]},
+{id:'no-heat',c:'Power and home',t:'No heat at home',k:'cold house furnace broken freezing winter power out warm heater',l:'Shrink the space you heat. Never burn anything indoors that belongs outdoors.',src:'Ready.gov; CDC',s:[
+['Move everyone into one room.','Close the doors to rooms you are not using. Cover the windows and block drafts under doors.'],
+['Dress in loose layers, with a hat, and share blankets.','Get out of anything damp.'],
+['Keep an electric space heater 3 feet (1 m) from anything that can burn.','Plug it straight into the wall, not a power strip. Turn it off when you sleep.'],
+['Check that your carbon monoxide alarm works.','Headache, dizziness or nausea in more than one person? Get everyone outside, then call for help.'],
+['Look for hypothermia.','Shivering, confusion, fumbling, slurred speech. Babies may be cold, red and very low on energy.'],
+['Too cold to stay? Go to a warming center, or to friends.','Go before dark and before the roads get worse. In the US, call 211 to find one.']],n:['Heat the house with a gas stove or oven.','Run a generator, grill or camp stove inside, in a garage, or within 20 feet (6 m) of a window, door or vent.']},
+{id:'no-ac',c:'Power and home',t:'Too hot, no air conditioning',k:'heat wave hot house fan ac broken cooling summer elderly',l:'Find somewhere cool. A fan alone may not protect you.',src:'CDC; Ready.gov',s:[
+['Go somewhere with air conditioning, even for a few hours.','A library, a mall, a friend, a cooling center. In the US, call 211 to find one.'],
+['Cool your skin with water.','A cool shower or bath, or a damp cloth.'],
+['Use a fan only when the room is below 90°F (32°C).','Hotter than that, a fan can heat you up.'],
+['Drink water before you feel thirsty.','If a doctor limits your fluids, ask them how much.'],
+['Close the shades and skip the stove and oven.','Wear light, loose clothes.'],
+['Check on people who are over 65, sick, very young or alone.','Go in person if you can.'],
+['Hot, confused or passed out is heat stroke.','Call for help and start cooling them. Open the Heat stroke guide.']],n:['Leave a child or a pet in a parked car, even for a minute.']},
+{id:'fire-build',c:'Finding your way',t:'Build a fire outdoors',k:'campfire start fire warm tinder kindling matches lighter wood survival',l:'Small, clear of everything, and never left alone.',src:'U.S. Forest Service; National Park Service',s:[
+['Check that fires are allowed.','In a fire ban or high wind, do not light one unless your life depends on it.'],
+['Pick level ground, out of the wind, away from trees, dry grass and slopes.','Use an existing fire ring if there is one.'],
+['Scrape a 10-foot (3 m) circle down to bare soil.','Nothing hanging overhead. Keep spare wood well back and upwind.'],
+['Gather three sizes of dead, dry wood.','Tinder: dry leaves, grass, needles, tiny twigs. Kindling: sticks thinner than 1 inch. Fuel: bigger pieces.'],
+['Light the tinder first. Add kindling as it catches, then fuel.','Leave gaps so air gets in. Keep the fire small.'],
+['To put it out: drown it, stir it, feel it.','Pour on water, stir the ashes, pour again. Hold the back of your hand near it. If it is too hot to touch, it is too hot to leave.']],n:['Light a fire inside a tent, a car or a closed shelter. The fumes can kill you.','Use gasoline to start it.']},
+{id:'car-water',c:'Cars and water',t:'Car in water',k:'sinking vehicle submerged drowning lake river canal flood trapped window',l:'Seat belts off, windows open, out. You have about a minute. Do not stop to call.',src:'Manitoba Public Insurance driver’s handbook; vehicle escape researchers interviewed by NPR',s:[
+['Seat belts off.','Yours first, then the children’s.'],
+['Open a side window right away.','Electric windows often still work at first. Once the water is above the glass, it may not open.'],
+['Will not open? Break a side window.','Use a window punch if you have one. Hit near the edge, not the middle. Windshields are much harder to break.'],
+['Children out first, oldest to youngest, then you.','Push them out ahead of you. It is very hard to get back in.'],
+['Swim clear, hold on to something that floats, then call for help.','']],n:['Open the door while the car is still floating. Water rushes in and it sinks faster.','Drive into water on a road. Turn around.']},
+{id:'rip',c:'Cars and water',t:'Rip current',k:'ocean beach swim pulled out sea undertow drowning lifeguard waves',l:'It pulls you out, not under. Do not swim against it.',src:'National Weather Service',s:[
+['Float and breathe.','Fighting it is what wears people out.'],
+['Wave and yell for help.','Face the shore and wave your arms.'],
+['Swim along the beach, not toward it.','Rip currents are usually narrow. Follow the shoreline until the pull stops.'],
+['Then swim back at an angle, away from the current.',''],
+['Cannot get out of it? Float or tread water.','Keep waving. It gets weaker past the breaking waves.'],
+['Someone else is caught? Get a lifeguard, or call.','Throw them something that floats and tell them to swim along the beach. Do not go in after them.']]},
+{id:'jump',c:'Cars and water',t:'Dead car battery',k:'jump start jumper cables car will not start stranded battery booster',l:'Red to dead, red to good, black to good, black to bare metal.',src:'AAA; Consumer Reports',s:[
+['Check the battery and the owner’s manual first.','Cracked, leaking or frozen? Do not jump it. Some cars, and many hybrids and electric cars, have their own steps.'],
+['Park close, but not touching. Both cars off and in park.','Take off rings and watches. Stay out of traffic.'],
+['Red clamp to the plus (+) on the dead battery.','Then the other red clamp to the plus (+) on the good battery.'],
+['Black clamp to the minus (-) on the good battery.','Then the last black clamp to bare metal on the dead car’s engine, away from its battery.'],
+['Start the good car. Wait a few minutes, then try the dead one.','No luck? Check that the clamps bite on clean metal and try again.'],
+['Take the cables off in reverse.','Black from bare metal, black from the good battery, red from the good battery, red from the dead one.'],
+['Drive somewhere you can get the battery tested.','It may not start again if you turn it off.']],n:['Let the clamps touch each other once any of them is connected.','Lean over the battery, smoke or use a flame near it.']}
 ];
