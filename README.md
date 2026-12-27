@@ -9,7 +9,7 @@ This repository is the app's code, so you don't have to take our word for what i
 
 ## What it does with your data
 
-- Maps, pins, articles, trips, medical cards and your family plan are stored in your browser. They are not sent to NEATLABS.
+- Maps, pins, articles, trips, medical cards, recorded times and your family plan are stored in your browser. They are not sent to NEATLABS.
 - A backup file is made on your phone and goes only where you put it. The password is optional (AES-256-GCM, key from PBKDF2). Without one, anyone with the file can read it.
 - There is no account, no ads and no visitor tracking in the app.
 - It asks for location, the camera light or motion sensors only when you tap something that needs them.
